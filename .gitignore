@@ -12,8 +12,7 @@ venv/
 # Raw datasets
 data/raw/
 
-# Generated model files
-models/*.joblib
+
 
 # OS files
 .DS_Store
